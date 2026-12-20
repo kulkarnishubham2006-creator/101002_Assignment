@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunbeam Institute - Admission</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="images/logo.webp.jpg" alt="Sunbeam Logo">
+        <h1>Sunbeam Institute of Information Technology</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="courses.html">Courses</a>
+        <a href="admission.html">Admission</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+    </nav>
+
+    <section class="form-box">
+
+        <h2>Admission Form</h2>
+
+        <form>
+
+            <label>Full Name</label>
+            <input type="text"
+                   name="fullname"
+                   placeholder="Enter your full name"
+                   required>
+
+            <label>Email Address</label>
+            <input type="email"
+                   name="email"
+                   placeholder="Enter your email"
+                   required>
+
+            <label>Mobile Number</label>
+            <input type="tel"
+                   name="mobile"
+                   pattern="[0-9]{10}"
+                   placeholder="Enter mobile number"
+                   required>
+
+            <label>Qualification</label>
+            <input type="text"
+                   name="qualification"
+                   placeholder="Enter your qualification"
+                   required>
+
+            <label>Select Course</label>
+
+            <select name="course" required>
+
+                <option value="">Select Course</option>
+                <option>Full Stack Development</option>
+                <option>Java Programming</option>
+                <option>Python Programming</option>
+                <option>Data Science</option>
+                <option>Database Management</option>
+                <option>Artificial Intelligence</option>
+
+            </select>
+
+            <label>Address</label>
+
+            <textarea name="address"
+                      rows="3"
+                      placeholder="Enter your address"
+                      required></textarea>
+
+            <button type="submit">Apply Now</button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sunbeam Institute. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
